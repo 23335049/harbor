@@ -104,6 +104,10 @@ type Registry struct {
 	Status          string      `json:"status"`
 	CreationTime    time.Time   `json:"creation_time"`
 	UpdateTime      time.Time   `json:"update_time"`
+	// 新增 mTLS 相关字段
+	ClientCert  string      `orm:"column(client_cert)" json:"client_cert,omitempty"`
+	ClientKey   string      `orm:"column(client_key)" json:"client_key,omitempty"`
+	CACert      string      `orm:"column(ca_cert)" json:"ca_cert,omitempty"`
 }
 
 // FilterStyle ...
